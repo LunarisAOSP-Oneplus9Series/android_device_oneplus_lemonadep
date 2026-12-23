@@ -8,4 +8,7 @@
     <!-- The amb670yf01 panel is driven through a Pixelworks Iris5 chip. -->
     <bool name="config_irisMemcSupported">true</bool>
 
+    <!-- The amb670yf01 panel has OPLUS ADFR (LTPO 1-120 Hz). -->
+    <bool name="config_ltpoSupported">true</bool>
+
 </resources>
